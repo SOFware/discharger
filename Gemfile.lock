@@ -167,7 +167,7 @@ GEM
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
-    prism (2.1.0)
+    prism (2.3.0)
     puma (8.0.2)
       nio4r (~> 2.0)
     racc (1.8.1)
